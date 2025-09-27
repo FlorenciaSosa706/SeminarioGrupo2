@@ -1,0 +1,32 @@
+[
+  {
+    "nombre": "Juan Pérez",
+    "monto": 15000,
+    "contacto": "+541112345678",
+    "motivo": "Pago pendiente de servicios"
+  },
+  {
+    "nombre": "María López",
+    "monto": 8000,
+    "contacto": "+541198765432",
+    "motivo": "Compra a crédito"
+  },
+  {
+    "nombre": "Carlos García",
+    "monto": 12000,
+    "contacto": "+541112233445",
+    "motivo": "Cuota impaga"
+  },
+  {
+    "nombre": "Lucía Fernández",
+    "monto": 5000,
+    "contacto": "+541176543210",
+    "motivo": "Servicio mensual no abonado"
+  },
+  {
+    "nombre": "Pedro Sánchez",
+    "monto": 20000,
+    "contacto": "+541134567890",
+    "motivo": "Préstamo personal"
+  }
+]
